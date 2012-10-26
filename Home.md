@@ -1,1 +1,1 @@
-Welcome to the allthethings wiki!
+Welcome to the Dashing wiki.
